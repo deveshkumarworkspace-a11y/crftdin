@@ -1,0 +1,10 @@
+{
+  "name": "crftd-agency",
+  "version": "1.0.0",
+  "description": "CRFTD.in Creative Agency Website",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "CRFTD.in",
+  "license": "ISC"
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRFTD.in | Creative Agency</title>
+    <meta name="description" content="CRFTD.in is a modern creative marketing agency specializing in digital brand growth, content production, social media strategy, and advertising campaigns.">
+    
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,400,700,500,600,300&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Phosphor Icons for UI Elements -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <div class="noise-overlay"></div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo-link">
+            <span class="logo-italic">we are</span>
+            <span class="logo-bold">crftd.in</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#services" class="hover-link">Services</a>
+            <a href="#work" class="hover-link">Work</a>
+            <a href="#about" class="hover-link">About</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+        <button class="menu-toggle" aria-label="Toggle Menu">
+            <i class="ph ph-list"></i>
+        </button>
+    </header>
+
+    <main data-scroll-container style="position: relative;">
+        <!-- Hero Section -->
+        <section class="hero" id="home" style="background-image: url('new_hero_bg.jpg'); background-size: 40%; background-repeat: no-repeat; background-position: center center; position: relative;">
+            
+            <div class="hero-content" style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; z-index: 2; height: 100%;">
+                <div class="hero-bottom" style="margin-top: auto; width: 100%; display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 3rem;">
+                    <p class="hero-subtitle reveal-fade" style="text-align: left;">LET'S BUILD YOUR BRAND TOGETHER. <br><br>We combine creative storytelling with performance marketing to help brands achieve measurable growth and a stronger digital presence.</p>
+                    <div class="scroll-indicator reveal-fade">
+                        <span>Scroll Down</span>
+                        <div class="scroll-line"></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Subtly darkening the background so the white/cream text stands out if needed, 
+                 or letting the image speak for itself. Since it's a rich maroon background, 
+                 removing the shapes for clarity. -->
+        </section>
+
+        <!-- Marquee Section -->
+        <section class="marquee-section">
+            <div class="marquee" aria-hidden="true">
+                <div class="marquee-inner">
+                    <span>SOCIAL MEDIA</span>
+                    <span class="dot">•</span>
+                    <span>CREATIVE DESIGN</span>
+                    <span class="dot">•</span>
+                    <span>BRANDING</span>
+                    <span class="dot">•</span>
+                    <span>STRATEGY</span>
+                    <span class="dot">•</span>
+                    <span>SOCIAL MEDIA</span>
+                    <span class="dot">•</span>
+                    <span>CREATIVE DESIGN</span>
+                    <span class="dot">•</span>
+                    <span>BRANDING</span>
+                    <span class="dot">•</span>
+                    <span>STRATEGY</span>
+                    <span class="dot">•</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section-padding" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title reveal-text">Core <br>Services.</h2>
+                    <p class="section-desc reveal-fade">End-to-End Brand Solutions: combining data-driven insights with premium creative visual storytelling.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card reveal-up">
+                        <div class="service-icon"><i class="ph ph-share-network"></i></div>
+                        <h3>Social Media Managing</h3>
+                        <p>We craft engaging, data-driven social strategies that build community, amplify your brand voice, and turn passive scrollers into loyal advocates.</p>
+                        <a href="social-media.html" class="service-link"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                    <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="service-icon"><i class="ph ph-target"></i></div>
+                        <h3>Paid Advertising</h3>
+                        <p>Maximize your ROI with hyper-targeted campaigns. We manage ad spends across platforms to ensure your message hits the right audience.</p>
+                        <a href="paid-advertising.html" class="service-link"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                    <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="service-icon"><i class="ph ph-video-camera"></i></div>
+                        <h3>Creative Content</h3>
+                        <p>From gripping copy to thumb-stopping graphics, we produce multi-format content designed specifically to capture attention and tell your story.</p>
+                        <a href="creative-content.html" class="service-link"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                    <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="service-icon"><i class="ph ph-confetti"></i></div>
+                        <h3>Event Management</h3>
+                        <p>We conceptualize and execute unforgettable physical events that leave a lasting impression and deeply connect with your target demographic.</p>
+                        <a href="event-management.html" class="service-link"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work/Portfolio Section -->
+        <section class="work section-padding" id="work">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title reveal-text">Selected <br>Works.</h2>
+                </div>
+
+                <div class="work-list">
+                    <div class="work-item reveal-up">
+                        <div class="work-image-wrapper">
+                            <a href="coffee-network.html">
+                                <img src="coffee-network-home.jpg" alt="Aesthetic flatlay of Coffee Network table: coffee, pizza, fries, and notebook" class="work-img parallax-img">
+                            </a>
+                        </div>
+                        <div class="work-info">
+                            <span class="work-category">Cafe & Hospitality / Raja Park, Jaipur</span>
+                            <h3 class="work-title"><a href="coffee-network.html" class="hover-link">Coffee Network</a></h3>
+                        </div>
+                    </div>
+
+
+                    <div class="work-item reveal-up">
+                        <div class="work-image-wrapper">
+                            <img src="heritage_resort.jpg" alt="Heritage Resort Bikaner exterior" class="work-img parallax-img" id="heritage-resort-img">
+                        </div>
+                        <div class="work-info">
+                            <span class="work-category">Luxury Resort / Bikaner, Rajasthan</span>
+                            <h3 class="work-title">Heritage Resort Bikaner</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-large reveal-fade" style="padding-top: 4rem;">
+                    <a href="#work" class="btn btn-outline">View All Case Studies</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="about-headline reveal-text">End-to-End <br>Brand Solutions.</h2>
+                    <p class="about-text reveal-fade">Premium creative production quality meets a strategic, data-driven approach. At CRFTD.in, we offer industry-competitive pricing without compromising on high-end visual storytelling. From discovery to growth tracking, we are your complete marketing package.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final "We Are" Statement Page Section -->
+        <section class="final-statement section-padding" style="min-height: 80vh; display: flex; align-items: center; justify-content: center; background-color: var(--bg-color);">
+            <div class="container text-center">
+                <div class="reveal-text">
+                    <h1 class="hero-title" style="margin: 0; font-size: clamp(4rem, 12vw, 14rem); letter-spacing: -0.02em; line-height: 0.9;">WE ARE <br><span class="accent" style="font-weight: 400; font-style: italic;">CRFTD.IN</span></h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / Footer -->
+        <footer class="footer" id="contact">
+            <div class="container">
+                <div class="footer-cta reveal-up">
+                    <p class="footer-subtitle">Have a project in mind?</p>
+                    <h2 class="massive-text"><a href="mailto:workspace@crftd.in" class="hover-link">Let's Craft <br>Something.</a></h2>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="logo">CRFTD.IN</div>
+                    <div class="footer-links">
+                        <a href="mailto:workspace@crftd.in">workspace@crftd.in</a>
+                        <a href="tel:+918448418814">+91 8448418814</a>
+                        <a href="https://www.instagram.com/crftdin/" target="_blank">@CRFTD.IN</a>
+                    </div>
+                    <div class="copyright">
+                        <p>&copy; 2026 CRFTD.in Creative Agency. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
